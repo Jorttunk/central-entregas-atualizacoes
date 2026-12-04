@@ -1,0 +1,7 @@
+{
+  "versionCode": 200,
+  "versionName": "1.100-teste",
+  "notas": "TESTE: mais segurança no login e no envio das baixas (só com usuário logado)",
+  "apkUrl": "https://raw.githubusercontent.com/Jorttunk/central-entregas-atualizacoes/main/CentralTESTE-200.apk",
+  "sha256": "d15c53833d9bd92b65ac00f71655eebc9f592f56bab94f7f0e4448d012fffeca"
+}
